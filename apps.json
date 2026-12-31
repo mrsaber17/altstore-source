@@ -1,0 +1,38 @@
+{
+  "name": "saber 私人源",
+  "identifier": "com.mrsaber17.source",
+  "subtitle": "HentaiPark 更新源",
+  "description": "个人自用 AltStore/SideStore/LiveContainer 软件源",
+  "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/assets/branding/app_icon.png",
+  "website": "https://github.com/mrsaber17/altstore-source",
+  "tintColor": "7C3AED",
+  "featuredApps": ["com.hentaipark.hentaiPark"],
+  "apps": [
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端",
+      "localizedDescription": "HentaiPark iOS 版（未签名 IPA，SideStore/LiveContainer 安装时自动签名）。内容来自第三方站点，18+。",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/assets/branding/app_icon.png",
+      "tintColor": "7C3AED",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.19.2",
+          "buildVersion": "107",
+          "date": "2026-12-31T02:48:13Z",
+          "localizedDescription": "v0.19.2",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
+          "size": 22833955,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
